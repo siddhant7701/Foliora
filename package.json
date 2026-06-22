@@ -1,0 +1,20 @@
+{
+  "name": "foliora",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Foliora — AI portfolio generator. Resume + GitHub to a deployable portfolio, powered by free APIs.",
+  "scripts": {
+    "designs": "node scripts/build-designs.mjs",
+    "predev": "node scripts/build-designs.mjs",
+    "prebuild": "node scripts/build-designs.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

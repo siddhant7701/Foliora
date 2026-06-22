@@ -1,0 +1,75 @@
+/* ===================================================================
+   FOLIORA — CUSTOM DESIGN TEMPLATE  (owner only)
+   ===================================================================
+   HOW TO ADD A NEW PORTFOLIO DESIGN:
+     1. Copy this file to designs/<your-name>.css  (e.g. designs/neon.css)
+        Files starting with "_" are ignored, so this template is never loaded.
+     2. Edit the CSS below however you like.
+     3. Run  `npm run designs`  (or just redeploy — it runs automatically),
+        and your design appears as a selectable theme for everyone.
+
+   META (optional comments read by the loader):
+     name:  Display name shown in the picker
+     desc:  Short description under the name
+     mode:  dark | light   (the default day/night mode for this design)
+
+   REQUIRED: your CSS must style at least .hero .name .card .skills
+             (otherwise the loader skips it).
+
+   FREE COLOR VARIABLES (the visitor's chosen palette is injected for you):
+     var(--accent)   var(--accent2)   var(--grad)
+
+   DAY / NIGHT: the visitor can toggle mode. To support both, style
+     body[data-mode="light"] .something { ... }
+     body[data-mode="dark"]  .something { ... }
+   If you don't, Foliora's neutral baseline still gives you working colors via
+     var(--bg) var(--surface) var(--text) var(--muted) var(--line)
+
+   THE HTML STRUCTURE YOU ARE STYLING (do not change — it is fixed):
+     header.hero > .hero-inner.wrap
+        .avatar (img or initial)
+        h1.name
+        .role
+        .tagline
+        .social > a
+     section.section.wrap
+        .label                (section heading)
+        .about
+     .skills > span
+     .card > [.card-img > img] + .card-body
+        .card-title (+ .star)
+        .tech
+        .cs > p (> b)         (Problem / Approach / Result, links auto-added)
+        .card-links > a (.primary = live demo, plain = code)
+     .gallery > .gitem > img  (click opens .lb lightbox)
+     footer
+   =================================================================== */
+
+/* name: My Design */
+/* desc: A custom Foliora design */
+/* mode: dark */
+
+.hero { padding: 40px 0; }
+.hero-inner { padding: 70px 0 50px; }
+
+.avatar { background: var(--surface); color: var(--accent); }
+
+.name { font-weight: 900; letter-spacing: -.02em; }
+.role { color: var(--accent); font-weight: 700; }
+.tagline { color: var(--muted); }
+
+.social a { border: 1px solid var(--line); }
+.social a:hover { border-color: var(--accent); }
+
+.label { color: var(--muted); letter-spacing: .16em; }
+
+.skills span { background: var(--surface); border: 1px solid var(--line); }
+
+.card { background: var(--surface); border: 1px solid var(--line); }
+.card:hover { border-color: var(--accent); }
+.card-title { color: var(--text); }
+.tech { color: var(--accent2); }
+
+.card-links a.primary { background: var(--grad); color: #07070b; }
+
+.gitem { border: 1px solid var(--line); }
